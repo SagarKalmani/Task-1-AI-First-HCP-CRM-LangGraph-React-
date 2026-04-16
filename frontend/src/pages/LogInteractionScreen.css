@@ -1,0 +1,62 @@
+.log-interaction-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  gap: 1.5rem;
+}
+
+.title-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.screen-title {
+  font-size: 1.5rem;
+  letter-spacing: -0.5px;
+}
+
+.screen-subtitle {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.panels-container {
+  display: flex;
+  flex: 1;
+  gap: 1.5rem;
+  min-height: 0; /* Important for flex child scrolling */
+}
+
+.form-panel-wrapper {
+  flex: 5;
+  background-color: var(--bg-secondary);
+  border-radius: var(--border-radius-md);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-panel-wrapper {
+  flex: 3;
+  background-color: var(--bg-secondary);
+  border-radius: var(--border-radius-md);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+@media (max-width: 1024px) {
+  .panels-container {
+    flex-direction: column;
+  }
+  
+  .chat-panel-wrapper {
+    height: 500px;
+    flex: none;
+  }
+}
